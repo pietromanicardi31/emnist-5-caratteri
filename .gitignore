@@ -1,0 +1,18 @@
+# ambiente Python (ognuno crea il suo)
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# dataset EMNIST: si scarica da solo, non va su GitHub
+data/
+
+# file dei vari editor e sistemi operativi
+.DS_Store
+.idea/
+.vscode/
+.ipynb_checkpoints/
+Thumbs.db
+
+# immagini di prova generate al volo da predici.py --anteprima
+risultati/anteprima.png
