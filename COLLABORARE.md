@@ -1,7 +1,8 @@
 # Come lavoriamo insieme
 
-Il progetto sta in un **repository GitHub privato**,
+Il progetto sta in un **repository GitHub pubblico**,
 [pietromanicardi31/emnist-5-caratteri](https://github.com/pietromanicardi31/emnist-5-caratteri): è l'ambiente condiviso.
+Chiunque può leggerlo e scaricarlo; per modificarlo bisogna essere invitati come collaboratori.
 Ognuno ha una copia del codice sul proprio computer, ci lavora e poi pubblica
 le modifiche. GitHub conserva tutta la storia (chi ha cambiato cosa e quando):
 niente si sovrascrive di nascosto e si può sempre tornare a una versione precedente.
